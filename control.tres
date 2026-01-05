@@ -1,0 +1,10 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://brnvydwbndrq6"]
+
+[sub_resource type="SystemFont" id="SystemFont_0fbet"]
+font_names = PackedStringArray("TeX Gyre Schola")
+
+[resource]
+Button/font_sizes/font_size = 30
+OptionButton/font_sizes/font_size = 100
+OptionButton/fonts/font = SubResource("SystemFont_0fbet")
+Panel/styles/panel = null
