@@ -1,15 +1,7 @@
-[gd_scene load_steps=4 format=3 uid="uid://dng8bpvvf0tcs"]
+[gd_scene load_steps=3 format=3 uid="uid://dng8bpvvf0tcs"]
 
 [ext_resource type="Script" uid="uid://bjk3yjje15dbu" path="res://control.gd" id="1_0fbet"]
 [ext_resource type="Theme" uid="uid://brnvydwbndrq6" path="res://control.tres" id="2_62e2m"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_62e2m"]
-bg_color = Color(0.957597, 0.976581, 0.844086, 1)
-border_width_left = 8
-border_width_top = 8
-border_width_right = 8
-border_width_bottom = 8
-border_color = Color(0.122252, 0.122252, 0.122252, 1)
 
 [node name="Control" type="Control"]
 layout_mode = 3
@@ -18,295 +10,100 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
 script = ExtResource("1_0fbet")
 
-[node name="HBoxContainer" type="AspectRatioContainer" parent="."]
-visible = false
+[node name="outer" type="HBoxContainer" parent="."]
 layout_mode = 2
-offset_right = 574.0
-offset_bottom = 648.0
+offset_right = 1152.0
+offset_bottom = 644.0
 grow_horizontal = 2
 grow_vertical = 2
+size_flags_vertical = 3
+
+[node name="inner" type="VBoxContainer" parent="outer"]
+layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Container3" type="SubViewportContainer" parent="HBoxContainer"]
+[node name="fieldbox" type="AspectRatioContainer" parent="outer/inner"]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-stretch = true
-
-[node name="SubViewport" type="SubViewport" parent="HBoxContainer/Container3"]
-handle_input_locally = false
-size = Vector2i(574, 574)
-size_2d_override = Vector2i(100, 141)
-size_2d_override_stretch = true
-render_target_update_mode = 0
-
-[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Container3/SubViewport"]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-size_flags_horizontal = 3
-
-[node name="Container3" type="SubViewportContainer" parent="HBoxContainer/Container3/SubViewport/VBoxContainer"]
-layout_mode = 2
-size_flags_vertical = 3
-stretch = true
-
-[node name="SubViewport" type="SubViewport" parent="HBoxContainer/Container3/SubViewport/VBoxContainer/Container3"]
-handle_input_locally = false
-size = Vector2i(100, 68)
-size_2d_override = Vector2i(100, 141)
-size_2d_override_stretch = true
-render_target_update_mode = 4
-
-[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/Container3/SubViewport/VBoxContainer/Container3/SubViewport"]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Container2" type="SubViewportContainer" parent="HBoxContainer/Container3/SubViewport/VBoxContainer/Container3/SubViewport/HBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-stretch = true
-
-[node name="SubViewport" type="SubViewport" parent="HBoxContainer/Container3/SubViewport/VBoxContainer/Container3/SubViewport/HBoxContainer/Container2"]
-handle_input_locally = false
-size = Vector2i(48, 141)
-size_2d_override = Vector2i(100, 140)
-size_2d_override_stretch = true
-render_target_update_mode = 4
-
-[node name="OptionButton" type="OptionButton" parent="HBoxContainer/Container3/SubViewport/VBoxContainer/Container3/SubViewport/HBoxContainer/Container2/SubViewport"]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -16.0
-offset_top = -10.0
-offset_right = 16.0
-offset_bottom = 10.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Container3" type="SubViewportContainer" parent="HBoxContainer/Container3/SubViewport/VBoxContainer/Container3/SubViewport/HBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-stretch = true
-
-[node name="SubViewport" type="SubViewport" parent="HBoxContainer/Container3/SubViewport/VBoxContainer/Container3/SubViewport/HBoxContainer/Container3"]
-handle_input_locally = false
-size = Vector2i(48, 141)
-size_2d_override = Vector2i(100, 141)
-size_2d_override_stretch = true
-render_target_update_mode = 4
-
-[node name="OptionButton" type="OptionButton" parent="HBoxContainer/Container3/SubViewport/VBoxContainer/Container3/SubViewport/HBoxContainer/Container3/SubViewport"]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -16.0
-offset_top = -10.0
-offset_right = 16.0
-offset_bottom = 10.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Container2" type="SubViewportContainer" parent="HBoxContainer/Container3/SubViewport/VBoxContainer"]
-layout_mode = 2
-size_flags_vertical = 3
-stretch = true
-
-[node name="SubViewport" type="SubViewport" parent="HBoxContainer/Container3/SubViewport/VBoxContainer/Container2"]
-handle_input_locally = false
-size = Vector2i(100, 69)
-render_target_update_mode = 4
-
-[node name="OptionButton" type="OptionButton" parent="HBoxContainer/Container3/SubViewport/VBoxContainer/Container2/SubViewport"]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -16.0
-offset_top = -10.0
-offset_right = 16.0
-offset_bottom = 10.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="HBoxContainer2" type="HBoxContainer" parent="."]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Tilespace" type="AspectRatioContainer" parent="HBoxContainer2"]
-visible = false
-layout_mode = 2
-size_flags_horizontal = 3
 ratio = 1.414
 
-[node name="Container3" type="SubViewportContainer" parent="HBoxContainer2/Tilespace"]
+[node name="HBoxContainer" type="HBoxContainer" parent="outer/inner/fieldbox"]
+layout_mode = 2
+
+[node name="graytile" type="Panel" parent="outer/inner/fieldbox/HBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_vertical = 3
-stretch = true
-
-[node name="SubViewport" type="SubViewport" parent="HBoxContainer2/Tilespace/Container3"]
-handle_input_locally = false
-size = Vector2i(916, 648)
-size_2d_override = Vector2i(500, 500)
-size_2d_override_stretch = true
-render_target_update_mode = 0
-
-[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer2/Tilespace/Container3/SubViewport"]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
 theme = ExtResource("2_62e2m")
 
-[node name="Container3" type="SubViewportContainer" parent="HBoxContainer2/Tilespace/Container3/SubViewport/HBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="outer/inner"]
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-stretch = true
 
-[node name="SubViewport" type="SubViewport" parent="HBoxContainer2/Tilespace/Container3/SubViewport/HBoxContainer/Container3"]
-handle_input_locally = false
-size = Vector2i(248, 500)
-size_2d_override = Vector2i(500, 500)
-size_2d_override_stretch = true
-render_target_update_mode = 4
-
-[node name="OptionButton" type="OptionButton" parent="HBoxContainer2/Tilespace/Container3/SubViewport/HBoxContainer/Container3/SubViewport"]
-offset_left = 184.0
-offset_top = 172.0
-offset_right = 316.0
-offset_bottom = 328.0
-size_flags_horizontal = 6
-size_flags_vertical = 4
-theme = ExtResource("2_62e2m")
-item_count = 2
-popup/item_0/text = "---"
-popup/item_0/id = 1
-popup/item_1/text = "I"
-popup/item_1/id = 2
-
-[node name="Container4" type="SubViewportContainer" parent="HBoxContainer2/Tilespace/Container3/SubViewport/HBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-stretch = true
-
-[node name="SubViewport" type="SubViewport" parent="HBoxContainer2/Tilespace/Container3/SubViewport/HBoxContainer/Container4"]
-handle_input_locally = false
-size = Vector2i(248, 500)
-size_2d_override = Vector2i(500, 500)
-size_2d_override_stretch = true
-render_target_update_mode = 4
-
-[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer2/Tilespace/Container3/SubViewport/HBoxContainer/Container4/SubViewport"]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="OptionButton2" type="OptionButton" parent="HBoxContainer2/Tilespace/Container3/SubViewport/HBoxContainer/Container4/SubViewport/HBoxContainer"]
+[node name="split" type="Button" parent="outer/inner/HBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
 theme = ExtResource("2_62e2m")
-disabled = true
-alignment = 1
-selected = 0
-item_count = 3
-popup/item_0/text = "1"
-popup/item_0/id = 2
-popup/item_1/text = "---"
-popup/item_1/id = 1
-popup/item_2/text = "I"
-popup/item_2/id = 2
+text = "split"
 
-[node name="Container3" type="SubViewportContainer" parent="HBoxContainer2"]
+[node name="nothing" type="Button" parent="outer/inner/HBoxContainer"]
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-stretch = true
-
-[node name="SubViewport" type="SubViewport" parent="HBoxContainer2/Container3"]
-handle_input_locally = false
-size = Vector2i(956, 648)
-size_2d_override = Vector2i(500, 500)
-size_2d_override_stretch = true
-render_target_update_mode = 4
-
-[node name="Panel" type="Panel" parent="HBoxContainer2/Container3/SubViewport"]
-z_index = -1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-size_flags_horizontal = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_62e2m")
-
-[node name="OptionButton" type="OptionButton" parent="HBoxContainer2/Container3/SubViewport/Panel"]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -66.0
-offset_top = -78.0
-offset_right = 66.0
-offset_bottom = 78.0
-grow_horizontal = 2
-grow_vertical = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
 theme = ExtResource("2_62e2m")
-item_count = 2
-popup/item_0/text = "---"
-popup/item_0/id = 1
-popup/item_1/text = "I"
-popup/item_1/id = 2
+text = "nothing"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer2"]
+[node name="cut" type="Button" parent="outer/inner/HBoxContainer"]
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_stretch_ratio = 0.2
-
-[node name="Button" type="Button" parent="HBoxContainer2/VBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 6
+size_flags_horizontal = 6
+size_flags_vertical = 4
 theme = ExtResource("2_62e2m")
-text = "reduce"
+text = "cut"
 
-[node name="Button2" type="Button" parent="HBoxContainer2/VBoxContainer"]
+[node name="double" type="Button" parent="outer/inner/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+theme = ExtResource("2_62e2m")
+text = "double"
+
+[node name="swap" type="Button" parent="outer/inner/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+theme = ExtResource("2_62e2m")
+text = "swap"
+
+[node name="pair" type="Button" parent="outer/inner/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+theme = ExtResource("2_62e2m")
+text = "pair"
+
+[node name="buttons" type="VBoxContainer" parent="outer"]
+layout_mode = 2
+
+[node name="reset" type="Button" parent="outer/buttons"]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 6
 theme = ExtResource("2_62e2m")
 text = "reset"
 
-[node name="Button3" type="Button" parent="HBoxContainer2/VBoxContainer"]
+[node name="explain" type="Button" parent="outer/buttons"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+theme = ExtResource("2_62e2m")
+text = "explain
+moves"
+
+[node name="show" type="Button" parent="outer/buttons"]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 6
@@ -314,18 +111,12 @@ theme = ExtResource("2_62e2m")
 text = "show
 target"
 
-[node name="Button4" type="Button" parent="HBoxContainer2/VBoxContainer"]
+[node name="other" type="Button" parent="outer/buttons"]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 6
 theme = ExtResource("2_62e2m")
-text = "explain
-tiles"
+text = "other
+levels"
 
-[node name="Button5" type="Button" parent="HBoxContainer2/VBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 6
-theme = ExtResource("2_62e2m")
-text = "level
-select."
+[connection signal="pressed" from="outer/inner/HBoxContainer/split" to="." method="_on_split_pressed"]

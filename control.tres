@@ -1,10 +1,18 @@
-[gd_resource type="Theme" load_steps=2 format=3 uid="uid://brnvydwbndrq6"]
+[gd_resource type="Theme" load_steps=3 format=3 uid="uid://brnvydwbndrq6"]
 
 [sub_resource type="SystemFont" id="SystemFont_0fbet"]
 font_names = PackedStringArray("TeX Gyre Schola")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c1fgk"]
+bg_color = Color(0.470076, 0.470076, 0.470076, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0, 0, 0, 1)
 
 [resource]
 Button/font_sizes/font_size = 30
 OptionButton/font_sizes/font_size = 100
 OptionButton/fonts/font = SubResource("SystemFont_0fbet")
-Panel/styles/panel = null
+Panel/styles/panel = SubResource("StyleBoxFlat_c1fgk")
