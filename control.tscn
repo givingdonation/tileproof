@@ -15,16 +15,67 @@ size_flags_vertical = 3
 script = ExtResource("1_0fbet")
 
 [node name="outer" type="HBoxContainer" parent="."]
-layout_mode = 2
-offset_right = 1152.0
-offset_bottom = 644.0
-grow_horizontal = 2
-grow_vertical = 2
+layout_mode = 0
+offset_right = 925.0
+offset_bottom = 647.0
 size_flags_vertical = 3
 
 [node name="inner" type="VBoxContainer" parent="outer"]
 layout_mode = 2
 size_flags_horizontal = 3
+
+[node name="moves" type="HBoxContainer" parent="outer/inner"]
+layout_mode = 2
+size_flags_stretch_ratio = 0.0
+
+[node name="split" type="Button" parent="outer/inner/moves"]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+theme = ExtResource("2_62e2m")
+text = "split"
+
+[node name="nothing" type="Button" parent="outer/inner/moves"]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+theme = ExtResource("2_62e2m")
+text = "nothing"
+
+[node name="cut" type="Button" parent="outer/inner/moves"]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+theme = ExtResource("2_62e2m")
+text = "cut"
+
+[node name="double" type="Button" parent="outer/inner/moves"]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+theme = ExtResource("2_62e2m")
+text = "double"
+
+[node name="swap" type="Button" parent="outer/inner/moves"]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+theme = ExtResource("2_62e2m")
+text = "swap"
+
+[node name="pair" type="Button" parent="outer/inner/moves"]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+theme = ExtResource("2_62e2m")
+text = "pair"
+
+[node name="pair2" type="Button" parent="outer/inner/moves"]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+theme = ExtResource("2_62e2m")
+text = "color"
 
 [node name="fieldbox" type="AspectRatioContainer" parent="outer/inner"]
 layout_mode = 2
@@ -34,56 +85,12 @@ ratio = 1.414
 
 [node name="HBoxContainer" type="HBoxContainer" parent="outer/inner/fieldbox"]
 layout_mode = 2
+theme_override_constants/separation = 0
 
 [node name="graytile" type="Panel" parent="outer/inner/fieldbox/HBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("2_62e2m")
-
-[node name="HBoxContainer" type="HBoxContainer" parent="outer/inner"]
-layout_mode = 2
-
-[node name="split" type="Button" parent="outer/inner/HBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 6
-size_flags_vertical = 4
-theme = ExtResource("2_62e2m")
-text = "split"
-
-[node name="nothing" type="Button" parent="outer/inner/HBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 6
-size_flags_vertical = 4
-theme = ExtResource("2_62e2m")
-text = "nothing"
-
-[node name="cut" type="Button" parent="outer/inner/HBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 6
-size_flags_vertical = 4
-theme = ExtResource("2_62e2m")
-text = "cut"
-
-[node name="double" type="Button" parent="outer/inner/HBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 6
-size_flags_vertical = 4
-theme = ExtResource("2_62e2m")
-text = "double"
-
-[node name="swap" type="Button" parent="outer/inner/HBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 6
-size_flags_vertical = 4
-theme = ExtResource("2_62e2m")
-text = "swap"
-
-[node name="pair" type="Button" parent="outer/inner/HBoxContainer"]
-layout_mode = 2
-size_flags_horizontal = 6
-size_flags_vertical = 4
-theme = ExtResource("2_62e2m")
-text = "pair"
 
 [node name="buttons" type="VBoxContainer" parent="outer"]
 layout_mode = 2
@@ -95,14 +102,6 @@ size_flags_vertical = 6
 theme = ExtResource("2_62e2m")
 text = "reset"
 
-[node name="explain" type="Button" parent="outer/buttons"]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 6
-theme = ExtResource("2_62e2m")
-text = "explain
-moves"
-
 [node name="show" type="Button" parent="outer/buttons"]
 layout_mode = 2
 size_flags_horizontal = 4
@@ -110,6 +109,14 @@ size_flags_vertical = 6
 theme = ExtResource("2_62e2m")
 text = "show
 target"
+
+[node name="explain" type="Button" parent="outer/buttons"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+theme = ExtResource("2_62e2m")
+text = "explain
+moves"
 
 [node name="other" type="Button" parent="outer/buttons"]
 layout_mode = 2
@@ -119,4 +126,4 @@ theme = ExtResource("2_62e2m")
 text = "other
 levels"
 
-[connection signal="pressed" from="outer/inner/HBoxContainer/split" to="." method="_on_split_pressed"]
+[connection signal="pressed" from="outer/inner/moves/split" to="." method="_on_split_pressed"]

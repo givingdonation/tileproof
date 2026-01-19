@@ -5,11 +5,15 @@ font_names = PackedStringArray("TeX Gyre Schola")
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c1fgk"]
 bg_color = Color(0.470076, 0.470076, 0.470076, 1)
-border_width_left = 10
-border_width_top = 10
-border_width_right = 10
-border_width_bottom = 10
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
 border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
 
 [resource]
 Button/font_sizes/font_size = 30
